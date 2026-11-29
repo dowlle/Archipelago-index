@@ -9,6 +9,7 @@ tracker = "https://github.com/SchwartzGandhi/CVPoRPT/releases/tag/2.1"
 "cvpor1.3" = {}
 "cvpor1.3.2" = {}
 "cvpor2.0" = {}
+"cvpor2.0.1" = {}
 
 [[fuzz_results]]
 version = "cvpor1.2.2"
