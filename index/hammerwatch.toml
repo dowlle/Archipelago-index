@@ -15,3 +15,12 @@ seeds = 5000
 default_rate = 0.1666
 worst_hook = "check-determinism"
 worst_hook_rate = 0.430993
+
+[[fuzz_results]]
+version = "4.1.4"
+verdict = "broken"
+fuzzed_at = "2026-11-17"
+seeds = 5000
+default_rate = 0.0616
+worst_hook = "check-determinism"
+worst_hook_rate = 0.429487
