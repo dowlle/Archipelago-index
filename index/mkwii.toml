@@ -4,6 +4,7 @@ stability = "untested"
 
 [versions]
 "0.2.3" = { url = "https://github.com/toent/Archipelago-MKWii/releases/download/v0.2.3/mkwii.apworld" }
+"0.4.0" = { url = "https://github.com/toent/Archipelago-MKWii/releases/download/v0.4.0/mkwii.apworld" }
 
 [[fuzz_results]]
 version = "0.2.3"
@@ -13,3 +14,12 @@ seeds = 5000
 default_rate = 0.5314
 worst_hook = "check-determinism"
 worst_hook_rate = 0.963265
+
+[[fuzz_results]]
+version = "0.4.0"
+verdict = "broken"
+fuzzed_at = "2026-11-15"
+seeds = 5000
+default_rate = 0.5382
+worst_hook = "check-determinism"
+worst_hook_rate = 0.98419

@@ -22,6 +22,7 @@ stability = "stable"
 "1.2.2" = {}
 "1.3.0" = {}
 "1.4.1" = { url = "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/download/v1.4.1/outer_wilds.apworld" }
+"1.4.2" = { url = "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/download/v1.4.2/outer_wilds.apworld" }
 
 [[fuzz_results]]
 version = "1.4.1"
@@ -31,3 +32,12 @@ seeds = 5000
 default_rate = 0.0
 worst_hook = "default"
 worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "1.4.2"
+verdict = "broken"
+fuzzed_at = "2026-11-18"
+seeds = 2127
+default_rate = 0.153268
+worst_hook = "check-ut"
+worst_hook_rate = 0.165138

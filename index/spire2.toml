@@ -12,6 +12,8 @@ default_url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases
 "2.2.2" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.2/spire2.apworld" }
 "2.2.3" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.3/spire2.apworld" }
 "2.2.4" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.4/spire2.apworld" }
+"2.2.5" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.5/spire2.apworld" }
+"2.2.7" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.7/spire2.apworld" }
 
 [[fuzz_results]]
 version = "0.4.3-alpha"
@@ -81,6 +83,24 @@ version = "2.2.4"
 verdict = "clean"
 fuzzed_at = "2026-11-25"
 seeds = 3705
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.5"
+verdict = "clean"
+fuzzed_at = "2026-11-29"
+seeds = 3638
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.7"
+verdict = "clean"
+fuzzed_at = "2026-12-01"
+seeds = 3629
 default_rate = 0.0
 worst_hook = "default"
 worst_hook_rate = 0.0
