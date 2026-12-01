@@ -18,6 +18,7 @@ tracker = "https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonPop
 "1.7.1" = {}
 "1.7.2" = {}
 "1.8.1" = {}
+"1.8.2" = {}
 
 [[fuzz_results]]
 version = "1.2.5"
@@ -99,3 +100,12 @@ seeds = 5000
 default_rate = 0.0174
 worst_hook = "default"
 worst_hook_rate = 0.0174
+
+[[fuzz_results]]
+version = "1.8.2"
+verdict = "flaky"
+fuzzed_at = "2026-11-26"
+seeds = 5000
+default_rate = 0.0196
+worst_hook = "default"
+worst_hook_rate = 0.0196
