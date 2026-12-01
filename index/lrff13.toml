@@ -7,6 +7,7 @@ default_url = "https://github.com/Bartz24/ArchipelagoLR/releases/download/{{vers
 "0.3.1" = {}
 "0.4.0" = {}
 "0.5.1" = {}
+"0.5.2" = {}
 
 [[fuzz_results]]
 version = "0.5.1"
@@ -16,3 +17,12 @@ seeds = 5000
 default_rate = 0.0
 worst_hook = "check-item-location-count"
 worst_hook_rate = 0.44
+
+[[fuzz_results]]
+version = "0.5.2"
+verdict = "broken"
+fuzzed_at = "2026-11-17"
+seeds = 5000
+default_rate = 0.0
+worst_hook = "check-item-location-count"
+worst_hook_rate = 0.47

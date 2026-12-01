@@ -8,6 +8,12 @@ default_url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases
 "0.5.0-alpha" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/0.5.0-alpha/spire2.apworld" }
 "2.0.1" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.0.1/spire2.apworld" }
 "2.1.0" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.1.0/spire2.apworld" }
+"2.2.0" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.0/spire2.apworld" }
+"2.2.2" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.2/spire2.apworld" }
+"2.2.3" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.3/spire2.apworld" }
+"2.2.4" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.4/spire2.apworld" }
+"2.2.5" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.5/spire2.apworld" }
+"2.2.7" = { url = "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.7/spire2.apworld" }
 
 [[fuzz_results]]
 version = "0.4.3-alpha"
@@ -41,6 +47,60 @@ version = "2.1.0"
 verdict = "clean"
 fuzzed_at = "2026-11-15"
 seeds = 5000
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.0"
+verdict = "clean"
+fuzzed_at = "2026-11-19"
+seeds = 3660
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.2"
+verdict = "clean"
+fuzzed_at = "2026-11-21"
+seeds = 3627
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.3"
+verdict = "clean"
+fuzzed_at = "2026-11-23"
+seeds = 3653
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.4"
+verdict = "clean"
+fuzzed_at = "2026-11-25"
+seeds = 3705
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.5"
+verdict = "clean"
+fuzzed_at = "2026-11-29"
+seeds = 3638
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "2.2.7"
+verdict = "clean"
+fuzzed_at = "2026-12-01"
+seeds = 3629
 default_rate = 0.0
 worst_hook = "default"
 worst_hook_rate = 0.0

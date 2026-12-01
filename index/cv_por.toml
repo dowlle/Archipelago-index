@@ -9,6 +9,7 @@ tracker = "https://github.com/SchwartzGandhi/CVPoRPT/releases/tag/2.1"
 "cvpor1.3" = {}
 "cvpor1.3.2" = {}
 "cvpor2.0" = {}
+"cvpor2.0.1" = {}
 
 [[fuzz_results]]
 version = "cvpor1.2.2"
@@ -45,3 +46,12 @@ seeds = 5000
 default_rate = 0.0
 worst_hook = "check-determinism"
 worst_hook_rate = 0.19
+
+[[fuzz_results]]
+version = "cvpor2.0.1"
+verdict = "clean"
+fuzzed_at = "2026-11-29"
+seeds = 5000
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0

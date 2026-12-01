@@ -3,3 +3,13 @@ home = "https://github.com/jradcode23/LHP2-APWorld"
 
 [versions]
 "1.2.0" = { url = "https://github.com/jradcode23/LHP2-APWorld/releases/download/v1.2.0/lhp2.apworld" }
+"1.2.0_alpha_2" = { url = "https://github.com/jradcode23/LHP2-APWorld/releases/download/v1.2.0_alpha_2/lhp2.apworld" }
+
+[[fuzz_results]]
+version = "1.2.0_alpha_2"
+verdict = "broken"
+fuzzed_at = "2026-11-18"
+seeds = 248
+default_rate = 0.943548
+worst_hook = "no-restrictive-starts"
+worst_hook_rate = 0.961538

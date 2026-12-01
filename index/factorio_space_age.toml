@@ -4,6 +4,7 @@ stability = "untested"
 
 [versions]
 "2.2.1" = { url = "https://github.com/thejoshwolfe/Archipelago/releases/download/space-age-v2.2.1/factorio_space_age.apworld" }
+"space-age-v4.0.2" = { url = "https://github.com/thejoshwolfe/Archipelago/releases/download/space-age-v4.0.2/factorio_space_age.apworld" }
 
 [[fuzz_results]]
 version = "2.2.1"
@@ -13,3 +14,12 @@ seeds = 5000
 default_rate = 0.663
 worst_hook = "check-ut"
 worst_hook_rate = 0.7
+
+[[fuzz_results]]
+version = "space-age-v4.0.2"
+verdict = "broken"
+fuzzed_at = "2026-11-15"
+seeds = 5000
+default_rate = 0.1716
+worst_hook = "check-determinism"
+worst_hook_rate = 0.700472
