@@ -4,3 +4,13 @@ stability = "untested"
 
 [versions]
 "1.0.0.post4" = { url = "https://github.com/spencer2585/APESO/releases/download/0.2.2/eso.apworld" }
+"0.4.0" = { url = "https://github.com/spencer2585/APESO/releases/download/0.4.0/eso.apworld" }
+
+[[fuzz_results]]
+version = "0.4.0"
+verdict = "broken"
+fuzzed_at = "2026-11-15"
+seeds = 2445
+default_rate = 0.957873
+worst_hook = "default"
+worst_hook_rate = 0.957873

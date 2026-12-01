@@ -6,6 +6,8 @@ stability = "untested"
 [versions]
 "0.2.0" = {}
 "0.3.0b" = {}
+"0.3.0c" = {}
+"0.3.1" = {}
 
 [[fuzz_results]]
 version = "0.2.0"
@@ -20,6 +22,24 @@ worst_hook_rate = 0.0
 version = "0.3.0b"
 verdict = "clean"
 fuzzed_at = "2026-11-13"
+seeds = 5000
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "0.3.0c"
+verdict = "clean"
+fuzzed_at = "2026-11-21"
+seeds = 5000
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "0.3.1"
+verdict = "clean"
+fuzzed_at = "2026-11-25"
 seeds = 5000
 default_rate = 0.0
 worst_hook = "default"
