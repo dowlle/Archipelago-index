@@ -4,6 +4,7 @@ stability = "untested"
 
 [versions]
 "2.0.4rc0.post0" = { url = "https://github.com/Ars-Ignis/Archipelago/releases/download/v2.0.4-Crystalis/crystalis.apworld" }
+"3.0.2-Crystalis" = { url = "https://github.com/Ars-Ignis/Archipelago/releases/download/v3.0.2-Crystalis/crystalis.apworld" }
 
 [[fuzz_results]]
 version = "2.0.4rc0.post0"
@@ -13,3 +14,12 @@ seeds = 4256
 default_rate = 0.264333
 worst_hook = "default"
 worst_hook_rate = 0.264333
+
+[[fuzz_results]]
+version = "3.0.2-Crystalis"
+verdict = "broken"
+fuzzed_at = "2026-11-15"
+seeds = 4237
+default_rate = 0.38565
+worst_hook = "default"
+worst_hook_rate = 0.38565

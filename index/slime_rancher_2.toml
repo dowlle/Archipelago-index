@@ -10,6 +10,7 @@ stability = "unstable"
 "0.14.2" = {}
 "0.16.0" = {}
 "0.17.0" = {}
+"0.17.1" = {}
 
 [[fuzz_results]]
 version = "0.14.2"
@@ -37,3 +38,12 @@ seeds = 4854
 default_rate = 0.085703
 worst_hook = "check-ut"
 worst_hook_rate = 0.094262
+
+[[fuzz_results]]
+version = "0.17.1"
+verdict = "broken"
+fuzzed_at = "2026-11-18"
+seeds = 4855
+default_rate = 0.085067
+worst_hook = "check-ut"
+worst_hook_rate = 0.091858

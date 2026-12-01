@@ -5,6 +5,7 @@ stability = "untested"
 [versions]
 "0.7.0" = { url = "https://github.com/BrittisH39/Hades2Archipelago/releases/download/v0.7.0/Hades2Rogue.apworld" }
 "0.9.3" = { url = "https://github.com/BrittisH39/Hades2Archipelago/releases/download/v0.9.3/Hades2Rogue.apworld" }
+"0.11.0" = { url = "https://github.com/BrittisH39/Hades2Archipelago/releases/download/v0.11.0/Hades2Rogue.apworld" }
 
 [[fuzz_results]]
 version = "0.7.0"
@@ -23,3 +24,12 @@ seeds = 3250
 default_rate = 0.067385
 worst_hook = "check-determinism"
 worst_hook_rate = 0.700617
+
+[[fuzz_results]]
+version = "0.11.0"
+verdict = "clean"
+fuzzed_at = "2026-11-16"
+seeds = 3699
+default_rate = 0.000541
+worst_hook = "default"
+worst_hook_rate = 0.000541

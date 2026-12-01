@@ -15,6 +15,7 @@ default_url = "https://github.com/Mekurushi/Archipelago_Pokepark/releases/downlo
 "1.2.4" = {}
 "1.2.6" = {}
 "1.2.7" = {}
+"1.2.9" = {}
 
 [[fuzz_results]]
 version = "1.2.1"
@@ -60,3 +61,12 @@ seeds = 2892
 default_rate = 0.001729
 worst_hook = "check-determinism"
 worst_hook_rate = 0.598616
+
+[[fuzz_results]]
+version = "1.2.9"
+verdict = "clean"
+fuzzed_at = "2026-11-18"
+seeds = 2931
+default_rate = 0.001365
+worst_hook = "no-restrictive-starts"
+worst_hook_rate = 0.001367

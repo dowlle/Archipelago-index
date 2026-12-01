@@ -4,6 +4,7 @@ stability = "untested"
 
 [versions]
 "1.1.2" = { url = "https://github.com/spencer2585/MCC-AP/releases/download/Alpha-1.1.2/halo_mcc.apworld" }
+"Alpha-1.2.3" = { url = "https://github.com/spencer2585/MCC-AP/releases/download/Alpha-1.2.3/halo_mcc.apworld" }
 
 [[fuzz_results]]
 version = "1.1.2"
@@ -13,3 +14,12 @@ seeds = 5000
 default_rate = 0.0
 worst_hook = "default"
 worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "Alpha-1.2.3"
+verdict = "broken"
+fuzzed_at = "2026-11-15"
+seeds = 5000
+default_rate = 0.501
+worst_hook = "default"
+worst_hook_rate = 0.501
