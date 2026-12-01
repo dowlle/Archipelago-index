@@ -35,3 +35,12 @@ seeds = 5000
 default_rate = 0.0518
 worst_hook = "check-ut"
 worst_hook_rate = 0.214
+
+[[fuzz_results]]
+version = "0.7.6"
+verdict = "broken"
+fuzzed_at = "2026-11-16"
+seeds = 5000
+default_rate = 0.0
+worst_hook = "no-restrictive-starts"
+worst_hook_rate = 0.1098
