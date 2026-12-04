@@ -46,3 +46,12 @@ seeds = 5000
 default_rate = 0.0
 worst_hook = "default"
 worst_hook_rate = 0.0
+
+[[fuzz_results]]
+version = "0.5.0"
+verdict = "clean"
+fuzzed_at = "2026-12-04"
+seeds = 2729
+default_rate = 0.0
+worst_hook = "default"
+worst_hook_rate = 0.0
